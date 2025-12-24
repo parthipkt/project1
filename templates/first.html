@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Swiggy Clone</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        .header {
+            background-color: #fc8019;
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        /* Banner */
+        .banner {
+            background-color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #666;
+        }
+
+        /* Search Box */
+        .search-box {
+            margin-top: 20px;
+        }
+
+        .search-box input {
+            width: 300px;
+            padding: 12px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .search-box button {
+            padding: 12px 20px;
+            background-color: #fc8019;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Restaurant Section */
+        .restaurants {
+            padding: 30px;
+        }
+
+        .restaurants h2 {
+            margin-bottom: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">Swiggy</div>
+        <div class="menu">
+            <a href="#">Login</a>
+            <a href="#">Sign Up</a>
+            <a href="#">Cart</a>
+        </div>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>Order food online</h1>
+        <p>From your favorite restaurants near you</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter your location">
+            <button>Search</button>
+        </div>
+    </div>
+
+    <!-- Restaurants -->
+    <div class="restaurants">
+        <h2>Popular Restaurants</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150" alt="Food">
+                <h3>Biryani House</h3>
+                <p>Indian, Biryani</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150" alt="Food">
+                <h3>Pizza World</h3>
+                <p>Italian, Pizza</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150" alt="Food">
+                <h3>Burger Hub</h3>
+                <p>Fast Food, Burger</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025 Swiggy Clone | For Learning Purpose
+    </div>
+
+</body>
+</html>
